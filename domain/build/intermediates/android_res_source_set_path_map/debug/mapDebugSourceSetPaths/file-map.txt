@@ -1,0 +1,8 @@
+com.example.domain-pngs-0 D:\Codex\stackAndroid\project\domain\build\generated\res\pngs\debug
+com.example.domain-updated_navigation_xml-1 D:\Codex\stackAndroid\project\domain\build\generated\updated_navigation_xml\debug
+com.example.domain-mergeDebugResources-2 D:\Codex\stackAndroid\project\domain\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+com.example.domain-mergeDebugResources-3 D:\Codex\stackAndroid\project\domain\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+com.example.domain-debug-4 D:\Codex\stackAndroid\project\domain\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.domain-debug-5 D:\Codex\stackAndroid\project\domain\build\intermediates\packaged_res\debug\packageDebugResources
+com.example.domain-debug-6 D:\Codex\stackAndroid\project\domain\src\debug\res
+com.example.domain-main-7 D:\Codex\stackAndroid\project\domain\src\main\res
