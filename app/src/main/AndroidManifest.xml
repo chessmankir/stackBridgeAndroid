@@ -15,16 +15,16 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.StackBridgeAndroid">
         <activity
-            android:name=".ProfileActivity"
+            android:name=".presentation.profile.ProfileActivity"
             android:exported="false" />
         <activity
-            android:name=".CourseDetailsActivity"
+            android:name=".presentation.details.CourseDetailsActivity"
             android:exported="false" />
         <activity
-            android:name=".HomeActivity"
+            android:name=".presentation.home.HomeActivity"
             android:exported="false" />
         <activity
-            android:name=".MainActivity"
+            android:name=".presentation.login.MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
